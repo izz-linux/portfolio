@@ -12,7 +12,7 @@
       "media": {
         "kind": "image",
         "src": "/projects/drovr.png",
-        "alt": "drovr Agents view showing an orchestrator agent's streamed output as it coordinates cleanup and restructure workers",
+        "alt": "drovr Agents view showing an orchestrator agent coordinating build and review workers through a multi-PR infrastructure ticket",
         "caption": "Agents view — an orchestrator coordinating its workers, with approvals routed to the inbox"
       }
     },
