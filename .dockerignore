@@ -7,3 +7,6 @@ Dockerfile*
 .gitignore
 README.md
 
+
+.claude/
+tsconfig.tsbuildinfo
