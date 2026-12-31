@@ -35,3 +35,5 @@ coverage/
 # (we DO commit Dockerfile, but ignore runtime artifacts)
 docker-data/
 
+# Generated Google Cloud authentication credentials
+gha-creds-*.json

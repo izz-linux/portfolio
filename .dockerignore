@@ -7,3 +7,9 @@ Dockerfile*
 .gitignore
 README.md
 
+
+.claude/
+tsconfig.tsbuildinfo
+
+# Generated Google Cloud authentication credentials
+gha-creds-*.json
